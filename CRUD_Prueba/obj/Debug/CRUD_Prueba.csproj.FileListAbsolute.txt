@@ -1,0 +1,10 @@
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\bin\Debug\CRUD_Prueba.exe.config
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\bin\Debug\CRUD_Prueba.exe
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\bin\Debug\CRUD_Prueba.pdb
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\obj\Debug\CRUD_Prueba.csproj.AssemblyReference.cache
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\obj\Debug\CRUD_Prueba.Form1.resources
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\obj\Debug\CRUD_Prueba.Properties.Resources.resources
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\obj\Debug\CRUD_Prueba.csproj.GenerateResource.cache
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\obj\Debug\CRUD_Prueba.csproj.CoreCompileInputs.cache
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\obj\Debug\CRUD_Prueba.exe
+C:\Users\ALEJANDRO VARGAS\source\repos\CRUD_Prueba\CRUD_Prueba\obj\Debug\CRUD_Prueba.pdb
